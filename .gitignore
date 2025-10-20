@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Build/Dist folders (compiled code)
+/dist
+/build
+
+# Environment variables (SECRETS - DO NOT COMMIT)
+.env
+.env.*

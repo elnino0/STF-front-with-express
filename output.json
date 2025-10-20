@@ -1,0 +1,313 @@
+{
+  "success": true,
+  "description": "Devices Information",
+  "devices": [
+    {
+      "abi": "x86_64",
+      "airplaneMode": false,
+      "battery": {
+        "health": "good",
+        "level": 100,
+        "scale": 100,
+        "source": "unknown_0",
+        "status": "not_charging",
+        "temp": 25,
+        "voltage": 5
+      },
+      "browser": {
+        "apps": [
+          {
+            "id": "com.android.chrome/com.google.android.apps.chrome.IntentDispatcher",
+            "name": "Chrome",
+            "selected": true,
+            "system": true,
+            "type": "chrome",
+            "developer": "Google Inc."
+          }
+        ],
+        "selected": true
+      },
+      "channel": "P916KmUKLQRvvavHCpmensBPSqY=",
+      "cpuPlatform": "",
+      "createdAt": "2025-09-15T16:05:22.367Z",
+      "display": {
+        "density": 2.625,
+        "fps": 60.000003814697266,
+        "height": 2400,
+        "id": 0,
+        "rotation": 0,
+        "secure": true,
+        "size": 6.2662034034729,
+        "url": "ws://localhost:7408",
+        "width": 1080,
+        "xdpi": 420,
+        "ydpi": 420
+      },
+      "group": {
+        "class": "standard",
+        "id": "97c8299fabc549ffbdd33d8a0638564a",
+        "lifeTime": {
+          "start": "2025-09-14T22:05:08.408Z",
+          "stop": "2026-09-14T22:05:08.408Z"
+        },
+        "lock": false,
+        "name": "Common",
+        "origin": "97c8299fabc549ffbdd33d8a0638564a",
+        "originName": "Common",
+        "owner": {
+          "email": "admin@stf.com",
+          "name": "admin"
+        },
+        "repetitions": 0
+      },
+      "logs_enabled": false,
+      "manufacturer": "GOOGLE",
+      "marketName": "emu64xa",
+      "model": "sdk_gphone64_x86_64",
+      "network": {
+        "connected": true,
+        "failover": false,
+        "roaming": false,
+        "subtype": "",
+        "type": "WIFI"
+      },
+      "openGLESVersion": "3.1",
+      "operator": "T-Mobile",
+      "owner": null,
+      "phone": {
+        "iccid": null,
+        "imei": null,
+        "imsi": null,
+        "network": null,
+        "phoneNumber": null
+      },
+      "platform": "Android",
+      "presenceChangedAt": "2025-09-17T20:11:32.823Z",
+      "present": false,
+      "product": "sdk_gphone64_x86_64",
+      "provider": {
+        "channel": "hYuRKJ6XR+yRaVWVowg6xg==",
+        "name": "ebc69babf7c5"
+      },
+      "ready": true,
+      "remoteConnect": false,
+      "remoteConnectUrl": null,
+      "reverseForwards": [],
+      "sdk": "36",
+      "serial": "emulator-5556",
+      "status": 1,
+      "statusChangedAt": "2025-09-17T20:11:32.558Z",
+      "statusTimeStamp": 160224668098577,
+      "usage": null,
+      "usageChangedAt": "2025-09-17T20:04:03.478Z",
+      "version": "16",
+      "using": false
+    },
+    {
+      "abi": "x86_64",
+      "airplaneMode": false,
+      "battery": {
+        "health": "good",
+        "level": 100,
+        "scale": 100,
+        "source": "unknown_0",
+        "status": "not_charging",
+        "temp": 25,
+        "voltage": 5
+      },
+      "browser": {
+        "apps": [
+          {
+            "id": "com.android.chrome/com.google.android.apps.chrome.IntentDispatcher",
+            "name": "Chrome",
+            "selected": true,
+            "system": true,
+            "type": "chrome",
+            "developer": "Google Inc."
+          }
+        ],
+        "selected": true
+      },
+      "channel": "hgGs041jbJgmWhVqckWwQPraaQA=",
+      "cpuPlatform": "",
+      "createdAt": "2025-09-15T16:06:44.134Z",
+      "display": {
+        "density": 3,
+        "fps": 60.000003814697266,
+        "height": 2992,
+        "id": 0,
+        "rotation": 0,
+        "secure": true,
+        "size": 6.833333492279053,
+        "url": "ws://localhost:7404",
+        "width": 1344,
+        "xdpi": 480,
+        "ydpi": 480
+      },
+      "group": {
+        "class": "standard",
+        "id": "97c8299fabc549ffbdd33d8a0638564a",
+        "lifeTime": {
+          "start": "2025-09-14T22:05:08.408Z",
+          "stop": "2026-09-14T22:05:08.408Z"
+        },
+        "lock": false,
+        "name": "Common",
+        "origin": "97c8299fabc549ffbdd33d8a0638564a",
+        "originName": "Common",
+        "owner": {
+          "email": "admin@stf.com",
+          "name": "admin"
+        },
+        "repetitions": 0
+      },
+      "logs_enabled": false,
+      "manufacturer": "GOOGLE",
+      "marketName": "emu64xa",
+      "model": "sdk_gphone64_x86_64",
+      "network": {
+        "connected": true,
+        "failover": false,
+        "roaming": false,
+        "subtype": "",
+        "type": "WIFI"
+      },
+      "openGLESVersion": "3.1",
+      "operator": "T-Mobile",
+      "owner": {
+        "email": "aliranrubin@gmail.com",
+        "group": "q/BRsbL8T4abSHmDFtil9Q==",
+        "name": "eliran"
+      },
+      "phone": {
+        "iccid": null,
+        "imei": null,
+        "imsi": null,
+        "network": null,
+        "phoneNumber": null
+      },
+      "platform": "Android",
+      "presenceChangedAt": "2025-09-17T15:26:11.661Z",
+      "present": true,
+      "product": "sdk_gphone64_x86_64",
+      "provider": {
+        "channel": "hYuRKJ6XR+yRaVWVowg6xg==",
+        "name": "ebc69babf7c5"
+      },
+      "ready": true,
+      "remoteConnect": false,
+      "remoteConnectUrl": null,
+      "reverseForwards": [],
+      "sdk": "36",
+      "serial": "emulator-5558",
+      "status": 3,
+      "statusChangedAt": "2025-09-17T15:26:11.634Z",
+      "statusTimeStamp": 143103472737824,
+      "usage": "automation",
+      "usageChangedAt": "2025-09-17T21:34:40.160Z",
+      "version": "16",
+      "using": true
+    },
+    {
+      "abi": "x86_64",
+      "airplaneMode": false,
+      "battery": {
+        "health": "good",
+        "level": 100,
+        "scale": 100,
+        "source": "unknown_0",
+        "status": "not_charging",
+        "temp": 25,
+        "voltage": 5
+      },
+      "browser": {
+        "apps": [
+          {
+            "id": "com.android.chrome/com.google.android.apps.chrome.IntentDispatcher",
+            "name": "Chrome",
+            "selected": true,
+            "system": true,
+            "type": "chrome",
+            "developer": "Google Inc."
+          }
+        ],
+        "selected": true
+      },
+      "channel": "+dMhGpFI28OEk/LJBQj8PqTFjWQ=",
+      "cpuPlatform": "",
+      "createdAt": "2025-09-15T16:05:22.364Z",
+      "display": {
+        "density": 2.625,
+        "fps": 60.000003814697266,
+        "height": 2400,
+        "id": 0,
+        "rotation": 0,
+        "secure": true,
+        "size": 6.2662034034729,
+        "url": "ws://localhost:7400",
+        "width": 1080,
+        "xdpi": 420,
+        "ydpi": 420
+      },
+      "group": {
+        "class": "standard",
+        "id": "97c8299fabc549ffbdd33d8a0638564a",
+        "lifeTime": {
+          "start": "2025-09-14T22:05:08.408Z",
+          "stop": "2026-09-14T22:05:08.408Z"
+        },
+        "lock": false,
+        "name": "Common",
+        "origin": "97c8299fabc549ffbdd33d8a0638564a",
+        "originName": "Common",
+        "owner": {
+          "email": "admin@stf.com",
+          "name": "admin"
+        },
+        "repetitions": 0
+      },
+      "logs_enabled": false,
+      "manufacturer": "GOOGLE",
+      "marketName": "emu64xa",
+      "model": "sdk_gphone64_x86_64",
+      "network": {
+        "connected": true,
+        "failover": false,
+        "roaming": false,
+        "subtype": "",
+        "type": "WIFI"
+      },
+      "openGLESVersion": "3.1",
+      "operator": "T-Mobile",
+      "owner": null,
+      "phone": {
+        "iccid": null,
+        "imei": null,
+        "imsi": null,
+        "network": null,
+        "phoneNumber": null
+      },
+      "platform": "Android",
+      "presenceChangedAt": "2025-09-17T15:26:11.660Z",
+      "present": true,
+      "product": "sdk_gphone64_x86_64",
+      "provider": {
+        "channel": "hYuRKJ6XR+yRaVWVowg6xg==",
+        "name": "ebc69babf7c5"
+      },
+      "ready": true,
+      "remoteConnect": false,
+      "remoteConnectUrl": null,
+      "reverseForwards": [],
+      "sdk": "36",
+      "serial": "emulator-5554",
+      "status": 3,
+      "statusChangedAt": "2025-09-17T15:26:11.632Z",
+      "statusTimeStamp": 143103470291116,
+      "usage": null,
+      "usageChangedAt": "2025-09-17T20:48:29.308Z",
+      "version": "16",
+      "using": false
+    }
+  ]
+}
